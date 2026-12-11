@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+Extracted_Project/
+*.zip
+*.rar
+*.backup
+.env
+.streamlit/secrets.toml
+*.pyc
